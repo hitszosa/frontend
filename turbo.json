@@ -4,13 +4,13 @@
   "tasks": {
     "build": {
       "dependsOn": ["^build", "lint", "check"],
-      "env": ["MOCK"],
+      "env": ["MOCK", "SITE_URL", "PUBLIC_ICP_NUMBER"],
       "passThroughEnv": ["GITHUB_CACHE_REFRESH", "GITHUB_TOKEN"],
       "outputs": ["dist/**"]
     },
     "dev": {
       "dependsOn": ["^build"],
-      "env": ["MOCK"],
+      "env": ["MOCK", "SITE_URL", "PUBLIC_ICP_NUMBER"],
       "passThroughEnv": ["GITHUB_CACHE_REFRESH", "GITHUB_TOKEN"],
       "cache": false,
       "persistent": true
@@ -21,7 +21,7 @@
     },
     "check": {
       "dependsOn": ["^check"],
-      "env": ["MOCK"],
+      "env": ["MOCK", "SITE_URL", "PUBLIC_ICP_NUMBER"],
       "outputs": []
     },
     "format": {

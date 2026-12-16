@@ -132,7 +132,7 @@ Mirrors `dev`, `check`, and `build` scripts run `help:generate` first. Turbo's `
 - The root workspace covers only `apps/*` and `packages/*`. The `vendor/mirrorz-help` submodule has its own package manager and build context; do not include it in root Turbo work.
 - Use Astro 6, TypeScript, Tailwind CSS 4, Vue 3, and Pinia according to the package being changed.
 - `@hitszosa/ui` is a source-first JIT package with no standalone build task; validate it through `astro check` and an app build.
-- `MOCK` is the only active monorepo runtime switch and accepts only `true` or `false`. Never enable it for production deployment.
+- `MOCK` accepts only `true` or `false`; never enable it for production deployment. Landing deployment switches are `SITE_URL` and `PUBLIC_ICP_NUMBER` (see `apps/landing/README.md`).
 - Keep `.env`, credentials, tokens, and private keys out of the repository. Production endpoint data is deployment-provided, not committed.
 
 ## Testing & QA

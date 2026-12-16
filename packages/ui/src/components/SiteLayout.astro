@@ -42,7 +42,12 @@ const description = providedDescription ?? site.description
 const currentPath = Astro.url.pathname
 const canonicalUrl = new URL(currentPath, Astro.site ?? site.origin)
 const feedUrl = new URL('/rss.xml', Astro.site ?? site.origin)
-const socialImageUrl = new URL('/icons/icon-512x512.png', 'https://www.osa.moe')
+const socialImageUrl = new URL(
+  '/icons/icon-512x512.png',
+  activeSite === 'landing' && Astro.site
+    ? Astro.site.origin
+    : 'https://www.osa.moe',
+)
 ---
 
 <!doctype html>

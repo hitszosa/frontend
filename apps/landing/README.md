@@ -71,6 +71,13 @@ examples/content/
 
 `href` 和 `description` 必填，`label` 默认为“打开链接”。外部链接会在新标签页打开，站内链接保持当前标签页。不使用组件时，详情页不会自动生成相关链接区域。
 
+## 部署环境变量
+
+| 变量 | 默认值 | 说明 |
+| --- | --- | --- |
+| `SITE_URL` | `https://www.osa.moe` | 站点 URL，用于 canonical、RSS、OG 图片和站内导航。必须为合法绝对 URL；部署到 EdgeOne 时设为 `https://www.osa.ac.cn`。 |
+| `PUBLIC_ICP_NUMBER` | 未设置 | 页脚 ICP 备案号，例如 `粤ICP备XXXXXXXX号-1`；未设置或为空时隐藏。 |
+
 ## 代码检查
 
 - `bun run lint`：运行 ESLint

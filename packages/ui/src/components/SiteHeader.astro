@@ -70,7 +70,10 @@ const {
 } = Astro.props
 const featuredServices = services.filter((item) => item.featured !== false)
 
-const landingUrl = 'https://www.osa.moe'
+const landingUrl =
+  activeSite === 'landing' && Astro.site
+    ? Astro.site.origin
+    : 'https://www.osa.moe'
 const servicesPageHref = `${landingUrl}/services`
 const navItems = [
   { label: '首页', href: `${landingUrl}/`, site: 'landing', path: '/' },
