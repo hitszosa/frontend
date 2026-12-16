@@ -1,0 +1,8 @@
+name: kako_
+github: EDGW
+order: 100
+projects:
+  - name: mcpm
+    description: 在命令行或终端界面管理 Minecraft 服务器、Velocity 集群和模组
+    href: https://github.com/hitszosa/mcpm
+    logo: https://avatars.githubusercontent.com/u/61033043?s=96&v=4

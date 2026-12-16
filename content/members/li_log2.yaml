@@ -1,0 +1,12 @@
+name: li_log2
+github: Li2548
+order: 100
+projects:
+  - name: FTB-Server-Installer-CN
+    description: 支持切换下载源的 FTB 服务器安装器
+    href: https://github.com/Li2548/FTB-Server-Installer-CN
+    logo: /member-images/li2548.webp
+  - name: MC-FTB-Dockerized-CN
+    description: 容器化部署 FTB 服务器，支持从拉取容器镜像开始换源
+    href: https://github.com/Li2548/MC-FTB-Dockerized-CN
+    logo: /member-images/li2548.webp

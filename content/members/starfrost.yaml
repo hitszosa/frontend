@@ -1,0 +1,8 @@
+name: starfrost
+github: pearsnow
+order: 100
+projects:
+  - name: Three.js 太阳系 3D 模型
+    description: 展示行星、卫星和彗星的轨道倾角、自转与公转周期
+    href: https://github.com/pearsnow/solar-system
+    logo: https://cdn.jsdelivr.net/gh/pearsnow/solar-system@main/public/favicon.svg

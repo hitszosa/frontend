@@ -1,0 +1,8 @@
+name: 根号分治
+github: yywlp
+order: 100
+projects:
+  - name: B站音乐
+    description: 从 B 站筛选单曲并下载为 MP3
+    href: https://github.com/yywlp/bili-music-downloader
+    logo: https://raw.githubusercontent.com/yywlp/bili-music-downloader/main/assets/app.png

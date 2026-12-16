@@ -1,0 +1,12 @@
+name: supremewen
+github: supremewen666
+order: 100
+image: /member-images/supremewen.webp
+projects:
+  - name: supremewen 的个人主页
+    href: https://github.com/supremewen666
+    type: website
+  - name: GovernMem
+    description: 研究智能体长期记忆的治理、演化与故障修复
+    href: https://github.com/supremewen666/GovernMem
+    logo: /member-images/supremewen.webp

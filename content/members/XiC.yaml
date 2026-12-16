@@ -1,8 +1,17 @@
 name: XiC
 github: ZreXoc
 order: 100
+image: https://avatars.githubusercontent.com/u/61901461?s=96&v=4
 projects:
   - name: XiC 的个人主页
     description: '你好！你好！'
     href: https://www.zrex.top/
     type: website
+  - name: sec
+    description: 基于 SOPS、age 的命令行工具，按需注入密钥并自动脱敏输出
+    href: https://github.com/ZreXoc/sec
+    logo: https://avatars.githubusercontent.com/u/61901461?s=96&v=4
+  - name: waywe
+    description: 用 Rust 编写的 Wayland 视频壁纸管理器，基于 mpvpaper
+    href: https://github.com/ZreXoc/waywe
+    logo: https://avatars.githubusercontent.com/u/61901461?s=96&v=4

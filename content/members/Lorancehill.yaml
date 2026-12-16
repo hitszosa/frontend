@@ -1,0 +1,8 @@
+name: Lorancehill
+github: Lorancehill
+order: 100
+projects:
+  - name: LLM-CUDA-Eval-Platform
+    description: 用大模型生成 CUDA 算子，在 Docker 沙箱中自动评测并根据 Nsight 性能数据调优
+    href: https://github.com/Lorancehill/LLM-CUDA-Eval-Platform
+    logo: https://avatars.githubusercontent.com/u/295572405?s=96&v=4
