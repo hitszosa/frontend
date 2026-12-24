@@ -79,12 +79,12 @@ const dateLabel = endDate
             <time datetime={date.toISOString()}>{dateLabel}</time>
           </dd>
         </div>
-        <div class="border-l-2 border-surface-border pl-4">
-          <dt class="ui-mono text-xs text-muted-fg">地点</dt>
-          <dd class="mt-1 text-surface-fg">
-            {location || '待定'}
-          </dd>
-        </div>
+        {(location || status !== '已结束') && (
+          <div class="border-l-2 border-surface-border pl-4">
+            <dt class="ui-mono text-xs text-muted-fg">地点</dt>
+            <dd class="mt-1 text-surface-fg">{location || '待定'}</dd>
+          </div>
+        )}
       </dl>
       <ContentRelations entry={event} />
     </header>

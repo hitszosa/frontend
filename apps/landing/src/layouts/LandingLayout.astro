@@ -60,7 +60,7 @@ const setupLandingMotion = () => {
     const items = Array.from(
       root.querySelectorAll<HTMLElement>(
         automaticallyMarkItems
-          ? ':scope > :first-child > *'
+          ? ':scope > :first-child > :not(.content-body)'
           : '[data-landing-reveal]',
       ),
     );
