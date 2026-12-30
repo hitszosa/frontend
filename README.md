@@ -29,6 +29,12 @@
 - Vue 3、Pinia（仅 Mirrors 的交互组件）
 - ESLint、[Biome](https://biomejs.dev/guides/getting-started/)、[Sherif](https://github.com/QuiiBz/sherif)
 
+## 认领社区任务
+
+从 [OSA 看板](https://hitszosa.github.io/guild-board/) 或 [新手任务列表](https://github.com/hitszosa/frontend/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+no%3Aassignee) 选一项，在对应的 GitHub Issue 单独评论 `/认领`，等机器人指派后再动手。暂时无法继续时可评论 `/取消认领`。没有关联的开放 PR 时，请在原帖同步进展；连续 7 天无更新会收到提醒，10 天后自动释放。
+
+按 Issue 的验收清单在本地验证，PR 正文写 `Closes #任务编号` 和实际验证结果。维护者可以用[社区任务表单](https://github.com/hitszosa/frontend/issues/new?template=taskdock-task.yml)发布新任务，适合首次贡献的请加 `good first issue`。
+
 ## 快速开始
 
 ```bash

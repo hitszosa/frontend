@@ -1,0 +1,56 @@
+schema: 1
+mode: headless
+snapshot:
+  branch: taskdock-data
+  outputPath: data/community-data.json
+  publicUrl: https://raw.githubusercontent.com/hitszosa/frontend/taskdock-data/data/community-data.json
+
+project:
+  name: HITSZ OSA Frontend
+  locale: zh-CN
+  repos:
+    - hitszosa/frontend
+  links:
+    discussions: https://github.com/hitszosa/frontend/issues
+
+governance:
+  claimCommands: [/认领, /claim, /领]
+  unclaimCommands: [/取消认领, /unclaim, /释放, /放弃]
+  remindAfterDays: 7
+  releaseAfterDays: 10
+  bugTriage:
+    includeInPortal: false
+  prGuard:
+    enabled: true
+    mode: warn
+    autoClose: false
+  taskLint:
+    enabled: true
+    mode: warn
+    checkEntryPaths: true
+
+agent:
+  guideFiles: [README.md, AGENTS.md]
+  defaultVerifyCmd: bun run check
+
+tracks:
+  - key: landing
+    label: 协会官网
+    labels: ["track: landing"]
+    keywords: ["apps/landing/"]
+  - key: mirrors
+    label: 镜像站前端
+    labels: ["track: mirrors"]
+    keywords: ["apps/mirrors/src/"]
+  - key: docs
+    label: 帮助与开发文档
+    labels: ["track: docs"]
+    keywords: ["content/mirrors/help-overrides/", "README.md"]
+  - key: ui
+    label: 共享组件与设计系统
+    labels: ["track: ui"]
+    keywords: ["packages/ui/"]
+  - key: tooling
+    label: 构建与检查工具
+    labels: ["track: tooling"]
+    keywords: ["scripts/", "packages/mirrorz-parser/"]

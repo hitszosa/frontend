@@ -1,0 +1,12 @@
+name: TaskDock Task Lint
+on:
+  issues:
+    types: [opened, edited, reopened, labeled, unlabeled]
+permissions:
+  contents: read
+  issues: write
+jobs:
+  lint:
+    uses: hitszosa/taskdock/.github/workflows/reusable-task-lint.yml@3e5b201bf246cd6b052653a69c24ce4a8a3d52bc # v0.3.4
+    with:
+      taskdock_ref: 3e5b201bf246cd6b052653a69c24ce4a8a3d52bc

@@ -1,0 +1,30 @@
+name: TaskDock Snapshot
+on:
+  push:
+    branches: [main]
+    paths: [taskdock.yml, .github/workflows/taskdock-snapshot.yml]
+  issues:
+    types: [opened, edited, closed, reopened, labeled, unlabeled, assigned, unassigned]
+  # Bot changes made with GITHUB_TOKEN do not fire another issues event.
+  workflow_run:
+    workflows: [TaskDock Claim, TaskDock Maintenance]
+    types: [completed]
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: read
+  pull-requests: read
+concurrency:
+  group: taskdock-snapshot
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    if: github.repository == 'hitszosa/frontend' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
+    uses: hitszosa/taskdock/.github/workflows/reusable-snapshot.yml@3e5b201bf246cd6b052653a69c24ce4a8a3d52bc # v0.3.4
+    with:
+      taskdock_ref: 3e5b201bf246cd6b052653a69c24ce4a8a3d52bc
+      output: branch
+      branch: taskdock-data
+      output_path: data/community-data.json

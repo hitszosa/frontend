@@ -1,0 +1,13 @@
+name: TaskDock PR Guard
+on:
+  pull_request_target:
+    types: [opened, edited, synchronize, reopened, ready_for_review]
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+jobs:
+  guard:
+    uses: hitszosa/taskdock/.github/workflows/reusable-pr-guard.yml@3e5b201bf246cd6b052653a69c24ce4a8a3d52bc # v0.3.4
+    with:
+      taskdock_ref: 3e5b201bf246cd6b052653a69c24ce4a8a3d52bc

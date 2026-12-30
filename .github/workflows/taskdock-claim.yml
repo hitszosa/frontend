@@ -1,0 +1,11 @@
+name: TaskDock Claim
+on:
+  issue_comment:
+    types: [created]
+permissions:
+  contents: read
+  issues: write
+jobs:
+  claim:
+    if: ${{ !github.event.issue.pull_request && startsWith(github.event.comment.body, '/') }}
+    uses: hitszosa/taskdock/.github/workflows/reusable-claim.yml@3e5b201bf246cd6b052653a69c24ce4a8a3d52bc # v0.3.4

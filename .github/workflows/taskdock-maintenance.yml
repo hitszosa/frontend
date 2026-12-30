@@ -1,0 +1,18 @@
+name: TaskDock Maintenance
+on:
+  schedule:
+    - cron: '33 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+  pull-requests: read
+jobs:
+  reconcile:
+    if: github.repository == 'hitszosa/frontend'
+    uses: hitszosa/taskdock/.github/workflows/reusable-reconcile.yml@3e5b201bf246cd6b052653a69c24ce4a8a3d52bc # v0.3.4
+    with:
+      taskdock_ref: 3e5b201bf246cd6b052653a69c24ce4a8a3d52bc
+  stale:
+    needs: reconcile
+    uses: hitszosa/taskdock/.github/workflows/reusable-stale-claims.yml@3e5b201bf246cd6b052653a69c24ce4a8a3d52bc # v0.3.4

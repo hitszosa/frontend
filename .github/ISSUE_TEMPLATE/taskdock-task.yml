@@ -1,0 +1,53 @@
+name: 社区任务
+description: 面向贡献者发布一项可独立验收的任务
+title: "[Task] "
+labels: ["status: available"]
+body:
+  - type: markdown
+    attributes:
+      value: 提交前请检查是否已有相同任务。认领已有任务请在原帖评论 `/认领`，等机器人指派后再动手。
+  - type: dropdown
+    id: track
+    attributes:
+      label: Track / 所属赛道
+      options:
+        - "track: landing"
+        - "track: mirrors"
+        - "track: docs"
+        - "track: ui"
+        - "track: tooling"
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal / 背景与目标
+      description: 说明现在的行为、预期效果和不需要改的部分。
+    validations:
+      required: true
+  - type: textarea
+    id: entries
+    attributes:
+      label: Entry Files / 入口文件
+      description: 每行一个仓库相对路径，新建文件在路径后标注 (new)。
+      placeholder: "- `apps/landing/README.md`"
+    validations:
+      required: true
+  - type: textarea
+    id: checklist
+    attributes:
+      label: Checklist / 验收清单
+      placeholder: "- [ ] 写出可以复现的操作和预期结果"
+    validations:
+      required: true
+  - type: textarea
+    id: verify
+    attributes:
+      label: Verify Command / 本地验证命令
+      description: 按任务替换为合适的命令，界面任务请补充本地 Mock 预览步骤。
+      value: |
+        ```sh
+        bun run check
+        ```
+    validations:
+      required: true
