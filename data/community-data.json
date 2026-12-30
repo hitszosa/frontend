@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T04:11:28Z",
+  "generatedAt": "2026-12-30T04:13:06Z",
   "project": {
     "name": "HITSZ OSA Frontend",
     "tagline": {
@@ -170,8 +170,8 @@
   },
   "metrics": {
     "totalTasks": 6,
-    "available": 6,
-    "claimed": 0,
+    "available": 5,
+    "claimed": 1,
     "blocked": 0,
     "done": 0,
     "contributors": 7
@@ -182,8 +182,8 @@
       "label": "协会官网",
       "description": "",
       "total": 1,
-      "available": 1,
-      "claimed": 0,
+      "available": 0,
+      "claimed": 1,
       "done": 0
     },
     {
@@ -235,7 +235,7 @@
       "url": "https://github.com/hitszosa/frontend/issues/20",
       "commentUrl": "https://github.com/hitszosa/frontend/issues/20#new_comment_field",
       "state": "open",
-      "status": "available",
+      "status": "claimed",
       "track": "landing",
       "difficulty": "good-first",
       "milestone": null,
@@ -260,13 +260,19 @@
         "enhancement",
         "good first issue",
         "help wanted",
-        "status: available",
+        "status: claimed",
         "track: landing"
       ],
-      "assignees": [],
-      "comments": 0,
+      "assignees": [
+        {
+          "login": "ZreXoc",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/61901461?v=4",
+          "url": "https://github.com/ZreXoc"
+        }
+      ],
+      "comments": 2,
       "createdAt": "2026-12-21T06:22:45Z",
-      "updatedAt": "2026-12-30T04:11:00Z"
+      "updatedAt": "2026-12-30T04:12:47Z"
     },
     {
       "number": 21,
