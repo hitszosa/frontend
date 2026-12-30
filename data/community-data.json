@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T04:10:08Z",
+  "generatedAt": "2026-12-30T04:11:28Z",
   "project": {
     "name": "HITSZ OSA Frontend",
     "tagline": {
@@ -169,8 +169,8 @@
     "defaultVerifyCmd": "bun run check"
   },
   "metrics": {
-    "totalTasks": 1,
-    "available": 1,
+    "totalTasks": 6,
+    "available": 6,
     "claimed": 0,
     "blocked": 0,
     "done": 0,
@@ -190,8 +190,8 @@
       "key": "mirrors",
       "label": "镜像站前端",
       "description": "",
-      "total": 0,
-      "available": 0,
+      "total": 2,
+      "available": 2,
       "claimed": 0,
       "done": 0
     },
@@ -199,8 +199,8 @@
       "key": "docs",
       "label": "帮助与开发文档",
       "description": "",
-      "total": 0,
-      "available": 0,
+      "total": 3,
+      "available": 3,
       "claimed": 0,
       "done": 0
     },
@@ -259,12 +259,204 @@
       "labels": [
         "enhancement",
         "good first issue",
-        "help wanted"
+        "help wanted",
+        "status: available",
+        "track: landing"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-21T06:22:45Z",
-      "updatedAt": "2026-12-21T06:22:45Z"
+      "updatedAt": "2026-12-30T04:11:00Z"
+    },
+    {
+      "number": 21,
+      "repo": "hitszosa/frontend",
+      "repoShort": "frontend",
+      "kind": "task",
+      "title": "更新 README 的开发指引",
+      "rawTitle": "[Task] 更新 README 的开发指引",
+      "url": "https://github.com/hitszosa/frontend/issues/21",
+      "commentUrl": "https://github.com/hitszosa/frontend/issues/21#new_comment_field",
+      "state": "open",
+      "status": "available",
+      "track": "docs",
+      "difficulty": "good-first",
+      "milestone": null,
+      "summary": "第一次运行镜像站时，根 README 的工作区表、目录树和帮助列表来源说法不一致。请沿着现有代码核对，帮下一位同学从全新克隆走到本地预览。只改根 README，不需要改构建脚本。",
+      "goal": "第一次运行镜像站时，根 README 的工作区表、目录树和帮助列表来源说法不一致。请沿着现有代码核对，帮下一位同学从全新克隆走到本地预览。只改根 README，不需要改构建脚本。",
+      "entries": [
+        "README.md",
+        "apps/mirrors/scripts/generate-help.ts",
+        "content/mirrors/help-overrides/README.md"
+      ],
+      "checklist": [
+        "工作区表包含 `packages/mirrorz-parser`，目录树能区分根 `content/` 和官网示例内容。",
+        "快速开始交代递归子模块的准备步骤，区分本地帮助覆盖文件和生成物。",
+        "按当前生成逻辑说明帮助列表来源，去掉已失效的旧域名说明；不把 Mock 构建当作生产部署。"
+      ],
+      "verifyCmd": "git submodule update --init --recursive\nbun install\nbun run dev:mirrors:mock",
+      "labels": [
+        "documentation",
+        "good first issue",
+        "help wanted",
+        "status: available",
+        "track: docs"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T04:11:01Z",
+      "updatedAt": "2026-12-30T04:11:01Z"
+    },
+    {
+      "number": 22,
+      "repo": "hitszosa/frontend",
+      "repoShort": "frontend",
+      "kind": "bug",
+      "title": "镜像站搜索忽略关键词首尾空白",
+      "rawTitle": "[Task] 镜像站搜索忽略关键词首尾空白",
+      "url": "https://github.com/hitszosa/frontend/issues/22",
+      "commentUrl": "https://github.com/hitszosa/frontend/issues/22#new_comment_field",
+      "state": "open",
+      "status": "available",
+      "track": "mirrors",
+      "difficulty": "good-first",
+      "milestone": null,
+      "summary": "在镜像站首页粘贴 ` Ubuntu ` 时，首尾空格也参与匹配。希望粘贴和手动输入得到一致的结果，输入框仍保留原文。适合刚学过 JavaScript 的同学。",
+      "goal": "在镜像站首页粘贴 ` Ubuntu ` 时，首尾空格也参与匹配。希望粘贴和手动输入得到一致的结果，输入框仍保留原文。适合刚学过 JavaScript 的同学。",
+      "entries": [
+        "apps/mirrors/src/components/index/MirrorList/MirrorList.vue"
+      ],
+      "checklist": [
+        "` Ubuntu `、`ubuntu` 和 `UBUNTU` 返回相同结果。",
+        "纯空格与清空搜索一样显示全部；不存在的关键词仍显示空结果。",
+        "保留输入框原文，只调整匹配逻辑，不改动镜像数据或请求。"
+      ],
+      "verifyCmd": "git submodule update --init --recursive\nbun install\nbun run dev:mirrors:mock",
+      "labels": [
+        "bug",
+        "good first issue",
+        "help wanted",
+        "status: available",
+        "track: mirrors"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T04:11:03Z",
+      "updatedAt": "2026-12-30T04:11:03Z"
+    },
+    {
+      "number": 23,
+      "repo": "hitszosa/frontend",
+      "repoShort": "frontend",
+      "kind": "bug",
+      "title": "镜像帮助：复制失败时提示手动复制",
+      "rawTitle": "[Task] 镜像帮助：复制失败时提示手动复制",
+      "url": "https://github.com/hitszosa/frontend/issues/23",
+      "commentUrl": "https://github.com/hitszosa/frontend/issues/23#new_comment_field",
+      "state": "open",
+      "status": "available",
+      "track": "mirrors",
+      "difficulty": "good-first",
+      "milestone": null,
+      "summary": "在 `/help/ubuntu/` 点复制，如果浏览器不支持剪贴板写入或拒绝授权，读者不知道复制是否成功。请为失败场景提供可见的反馈。",
+      "goal": "在 `/help/ubuntu/` 点复制，如果浏览器不支持剪贴板写入或拒绝授权，读者不知道复制是否成功。请为失败场景提供可见的反馈。",
+      "entries": [
+        "apps/mirrors/src/components/help/HelpCodeBlock.vue"
+      ],
+      "checklist": [
+        "剪贴板 API 不可用或写入被拒绝时提示手动复制，不显示成功。",
+        "允许写入时复制当前选项生成的文本，成功提示能正常消失。",
+        "快速连点或失败后重试，旧提示不会覆盖新结果。"
+      ],
+      "verifyCmd": "git submodule update --init --recursive\nbun install\nbun run dev:mirrors:mock",
+      "labels": [
+        "bug",
+        "good first issue",
+        "help wanted",
+        "status: available",
+        "track: mirrors"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T04:11:05Z",
+      "updatedAt": "2026-12-30T04:11:05Z"
+    },
+    {
+      "number": 24,
+      "repo": "hitszosa/frontend",
+      "repoShort": "frontend",
+      "kind": "task",
+      "title": "修正 Ubuntu 和 Ubuntu Ports 帮助中的旧版本死链",
+      "rawTitle": "[Task] 修正 Ubuntu 和 Ubuntu Ports 帮助中的旧版本死链",
+      "url": "https://github.com/hitszosa/frontend/issues/24",
+      "commentUrl": "https://github.com/hitszosa/frontend/issues/24#new_comment_field",
+      "state": "open",
+      "status": "available",
+      "track": "docs",
+      "difficulty": "good-first",
+      "milestone": null,
+      "summary": "[Ubuntu](https://mirrors.osa.moe/help/ubuntu/) 和 [Ubuntu Ports](https://mirrors.osa.moe/help/ubuntu-ports/) 都链接到返回 404 的 `/help/ubuntu-old-releases/`。请用本地文档覆盖机制修订这两处说明。",
+      "goal": "[Ubuntu](https://mirrors.osa.moe/help/ubuntu/) 和 [Ubuntu Ports](https://mirrors.osa.moe/help/ubuntu-ports/) 都链接到返回 404 的 `/help/ubuntu-old-releases/`。请用本地文档覆盖机制修订这两处说明。",
+      "entries": [
+        "content/mirrors/help-overrides/README.md",
+        "`content/mirrors/help-overrides/ubuntu/old-releases.zh.md` (new)",
+        "`content/mirrors/help-overrides/ubuntu-ports/ubuntu-ports.zh.md` (new)"
+      ],
+      "checklist": [
+        "参考 `vendor/mirrorz-help/zdoc/global/` 的同名文件，只覆盖这两个 Markdown 块，不改子模块或生成物。",
+        "明确旧版本已停止支持，核对 [Ubuntu 官方归档](https://old-releases.ubuntu.com/ubuntu/) 适用范围，不宣称本站提供旧版源。",
+        "两页都不再指向失效地址，保留 Ubuntu 到 Ubuntu Ports 的正常跳转和相邻配置。"
+      ],
+      "verifyCmd": "git submodule update --init --recursive\nbun install\nbun run dev:mirrors:mock",
+      "labels": [
+        "documentation",
+        "good first issue",
+        "help wanted",
+        "status: available",
+        "track: docs"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T04:11:07Z",
+      "updatedAt": "2026-12-30T04:11:07Z"
+    },
+    {
+      "number": 25,
+      "repo": "hitszosa/frontend",
+      "repoShort": "frontend",
+      "kind": "task",
+      "title": "修正 CentOS 帮助中 Vault 和 Stream 的失效链接",
+      "rawTitle": "[Task] 修正 CentOS 帮助中 Vault 和 Stream 的失效链接",
+      "url": "https://github.com/hitszosa/frontend/issues/25",
+      "commentUrl": "https://github.com/hitszosa/frontend/issues/25#new_comment_field",
+      "state": "open",
+      "status": "available",
+      "track": "docs",
+      "difficulty": "good-first",
+      "milestone": null,
+      "summary": "[CentOS 帮助](https://mirrors.osa.moe/help/centos/) 的“收录范围”链接到 `/help/centos-vault/` 和 `/help/centos-stream/`，两个地址都返回 404。请给读者提供可用的替代入口。",
+      "goal": "[CentOS 帮助](https://mirrors.osa.moe/help/centos/) 的“收录范围”链接到 `/help/centos-vault/` 和 `/help/centos-stream/`，两个地址都返回 404。请给读者提供可用的替代入口。",
+      "entries": [
+        "content/mirrors/help-overrides/README.md",
+        "`content/mirrors/help-overrides/centos/cover.zh.md` (new)"
+      ],
+      "checklist": [
+        "参考 `vendor/mirrorz-help/zdoc/global/centos/cover.zh.md`，只做本地文档覆盖，不改子模块或生成物。",
+        "区分历史归档与 CentOS Stream，分别给出核实过的官方入口，不把外站描述成本校服务。",
+        "保留 CentOS 7 已结束维护及建议迁移的提醒。"
+      ],
+      "verifyCmd": "git submodule update --init --recursive\nbun install\nbun run dev:mirrors:mock",
+      "labels": [
+        "documentation",
+        "good first issue",
+        "help wanted",
+        "status: available",
+        "track: docs"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T04:11:09Z",
+      "updatedAt": "2026-12-30T04:11:09Z"
     }
   ],
   "contributors": [
