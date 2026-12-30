@@ -1,0 +1,350 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-30T04:10:08Z",
+  "project": {
+    "name": "HITSZ OSA Frontend",
+    "tagline": {
+      "zh-CN": "AI 时代开源社区协作工作台",
+      "en": "AI-native open-source community workbench"
+    },
+    "locale": "zh-CN",
+    "accentColor": "#2563EB",
+    "basePath": "/frontend/",
+    "logo": null,
+    "repos": [
+      "hitszosa/frontend"
+    ],
+    "primaryRepo": "hitszosa/frontend",
+    "links": {
+      "docs": "https://github.com/hitszosa/frontend#readme",
+      "discussions": "https://github.com/hitszosa/frontend/issues",
+      "releases": "https://github.com/hitszosa/frontend/releases"
+    }
+  },
+  "governance": {
+    "claimCommands": [
+      "/认领",
+      "/claim",
+      "/领"
+    ],
+    "unclaimCommands": [
+      "/取消认领",
+      "/unclaim",
+      "/释放",
+      "/放弃"
+    ],
+    "remindAfterDays": 7,
+    "releaseAfterDays": 10,
+    "labels": {
+      "available": [
+        "status: available",
+        "状态: 可认领",
+        "help wanted",
+        "good first issue"
+      ],
+      "claimed": [
+        "status: claimed",
+        "状态: 开发中"
+      ],
+      "blocked": [
+        "status: blocked",
+        "status: discussing",
+        "状态: 阻塞",
+        "状态: 待讨论"
+      ],
+      "goodFirst": [
+        "good first issue",
+        "难度: 新手友好"
+      ],
+      "advanced": [
+        "difficulty: advanced",
+        "难度: 进阶"
+      ],
+      "bug": [
+        "bug"
+      ],
+      "ignore": [
+        "duplicate",
+        "invalid",
+        "wontfix"
+      ]
+    },
+    "bugTriage": {
+      "enabled": false,
+      "triggerLabels": [
+        "bug"
+      ],
+      "triageCommands": [
+        "/triage",
+        "/转任务"
+      ],
+      "targetLabel": "status: available",
+      "includeInPortal": false
+    },
+    "prGuard": {
+      "enabled": true,
+      "mode": "warn",
+      "autoClose": false,
+      "exemptMaintainers": true,
+      "exemptLabels": [
+        "guard: exempt",
+        "bypass-guard"
+      ],
+      "exemptBots": [
+        "dependabot[bot]",
+        "renovate[bot]",
+        "github-actions[bot]"
+      ],
+      "smallDocsExempt": {
+        "enabled": true,
+        "paths": [
+          "*.md",
+          "docs/**",
+          "LICENSE",
+          ".github/ISSUE_TEMPLATE/**"
+        ],
+        "maxFiles": 3,
+        "maxLines": 60
+      },
+      "claim": {
+        "enabled": true,
+        "requireLinkedIssue": true,
+        "allowNonClosingRefs": false,
+        "allowCommentGrace": true
+      },
+      "scope": {
+        "enabled": true,
+        "allowCompanionTests": true,
+        "allowCompanionDocs": true,
+        "maxChangedFiles": 30,
+        "driftWarnThreshold": 3,
+        "highRiskPaths": [
+          ".github/workflows/**",
+          "package-lock.json",
+          "pnpm-lock.yaml",
+          "yarn.lock",
+          "poetry.lock",
+          "Cargo.lock",
+          "gradle/libs.versions.toml",
+          "taskdock.yml",
+          "VOUCHED.td",
+          ".github/VOUCHED.td",
+          "CODEOWNERS",
+          "AGENTS.md",
+          "engine/pii_guard.py",
+          "scripts/verify_no_pii.py"
+        ]
+      },
+      "verification": {
+        "enabled": true,
+        "minEvidenceLength": 20,
+        "requireCheckedBoxes": false
+      },
+      "vouch": {
+        "enabled": false,
+        "file": ".github/VOUCHED.td",
+        "unvouchedPolicy": "require-claim",
+        "denouncedPolicy": "block"
+      }
+    },
+    "taskLint": {
+      "enabled": true,
+      "mode": "warn",
+      "lintLabels": [
+        "status: available",
+        "状态: 可认领"
+      ],
+      "checkEntryPaths": true,
+      "allowNewMarker": "(new)",
+      "maxGoodFirstEntries": 5
+    }
+  },
+  "agent": {
+    "guideFiles": [
+      "README.md",
+      "AGENTS.md"
+    ],
+    "issueTemplate": ".github/ISSUE_TEMPLATE/taskdock-task.yml",
+    "prTemplate": ".github/pull_request_template.md",
+    "defaultVerifyCmd": "bun run check"
+  },
+  "metrics": {
+    "totalTasks": 1,
+    "available": 1,
+    "claimed": 0,
+    "blocked": 0,
+    "done": 0,
+    "contributors": 7
+  },
+  "tracks": [
+    {
+      "key": "landing",
+      "label": "协会官网",
+      "description": "",
+      "total": 1,
+      "available": 1,
+      "claimed": 0,
+      "done": 0
+    },
+    {
+      "key": "mirrors",
+      "label": "镜像站前端",
+      "description": "",
+      "total": 0,
+      "available": 0,
+      "claimed": 0,
+      "done": 0
+    },
+    {
+      "key": "docs",
+      "label": "帮助与开发文档",
+      "description": "",
+      "total": 0,
+      "available": 0,
+      "claimed": 0,
+      "done": 0
+    },
+    {
+      "key": "ui",
+      "label": "共享组件与设计系统",
+      "description": "",
+      "total": 0,
+      "available": 0,
+      "claimed": 0,
+      "done": 0
+    },
+    {
+      "key": "tooling",
+      "label": "构建与检查工具",
+      "description": "",
+      "total": 0,
+      "available": 0,
+      "claimed": 0,
+      "done": 0
+    }
+  ],
+  "stages": [],
+  "tasks": [
+    {
+      "number": 20,
+      "repo": "hitszosa/frontend",
+      "repoShort": "frontend",
+      "kind": "task",
+      "title": "官网：在 MDX 正文中直接引用作者或讲者",
+      "rawTitle": "[Task] 官网：在 MDX 正文中直接引用作者或讲者",
+      "url": "https://github.com/hitszosa/frontend/issues/20",
+      "commentUrl": "https://github.com/hitszosa/frontend/issues/20#new_comment_field",
+      "state": "open",
+      "status": "available",
+      "track": "landing",
+      "difficulty": "good-first",
+      "milestone": null,
+      "summary": "写活动回顾或课程介绍时，我们目前用斜体 `*@name*` 表示作者或讲者。读者看不出这是谁，编辑也得反复手写样式和链接。希望能在 MDX 正文中用一种简短、统一的写法引用一个人，点击名字就能访问对应的 GitHub 主页。",
+      "goal": "写活动回顾或课程介绍时，我们目前用斜体 `*@name*` 表示作者或讲者。读者看不出这是谁，编辑也得反复手写样式和链接。希望能在 MDX 正文中用一种简短、统一的写法引用一个人，点击名字就能访问对应的 GitHub 主页。\n\n例如「本讲由 @用户名 主讲」或「本文由 昵称 整理」。具体语法和视觉设计留给认领者，可以先在评论里贴一个使用示例。范围只限正文，不改文章元数据，也不需要新建成员系统。",
+      "entries": [
+        "`apps/landing/src/components/content/RelatedLink.astro`（参考已有内容组件）",
+        "`apps/landing/src/components/SeriesPage.astro`（系列介绍）",
+        "`apps/landing/src/components/EventPage.astro`（活动和课程详情）",
+        "`apps/landing/src/pages/articles/[...id].astro`（文章详情）",
+        "`apps/landing/README.md`（用法说明）"
+      ],
+      "checklist": [
+        "在系列、活动和文章的 MDX 正文里可以直接引用作者，不需要每次手写 HTML 或样式。",
+        "支持按 GitHub 用户名引用，也可以指定不同的显示名；点击指向正确的个人主页。",
+        "放在行文和小标题里都自然，窄屏下可读，键盘可聚焦。头像不是必需项。",
+        "不改变普通斜体、邮箱、SSH 地址及代码块里的 `@`。",
+        "在 README 补充用法，PR 附本地预览截图和验证结果。使用示例内容即可，不要求改写正式文章。"
+      ],
+      "verifyCmd": "cd apps/landing\nbun run check\nbun run dev:mock",
+      "labels": [
+        "enhancement",
+        "good first issue",
+        "help wanted"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-21T06:22:45Z",
+      "updatedAt": "2026-12-21T06:22:45Z"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "ZreXoc",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/61901461?v=4",
+      "url": "https://github.com/ZreXoc",
+      "commits": 67,
+      "mergedPrs": 8,
+      "tracks": [],
+      "badges": [
+        "first-merge",
+        "core-builder"
+      ]
+    },
+    {
+      "login": "chenx-dust",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/16610294?v=4",
+      "url": "https://github.com/chenx-dust",
+      "commits": 56,
+      "mergedPrs": 4,
+      "tracks": [],
+      "badges": [
+        "first-merge"
+      ]
+    },
+    {
+      "login": "shirok1",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12044683?v=4",
+      "url": "https://github.com/shirok1",
+      "commits": 14,
+      "mergedPrs": 2,
+      "tracks": [],
+      "badges": [
+        "first-merge"
+      ]
+    },
+    {
+      "login": "iiChole",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/230967553?v=4",
+      "url": "https://github.com/iiChole",
+      "commits": 2,
+      "mergedPrs": 2,
+      "tracks": [],
+      "badges": [
+        "first-merge"
+      ]
+    },
+    {
+      "login": "HighIQ666",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/221370732?v=4",
+      "url": "https://github.com/HighIQ666",
+      "commits": 5,
+      "mergedPrs": 1,
+      "tracks": [],
+      "badges": [
+        "first-merge"
+      ]
+    },
+    {
+      "login": "0702hjj",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/206080543?v=4",
+      "url": "https://github.com/0702hjj",
+      "commits": 2,
+      "mergedPrs": 1,
+      "tracks": [],
+      "badges": [
+        "first-merge"
+      ]
+    },
+    {
+      "login": "StrayRN",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/54041027?v=4",
+      "url": "https://github.com/StrayRN",
+      "commits": 1,
+      "mergedPrs": 1,
+      "tracks": [],
+      "badges": [
+        "first-merge"
+      ]
+    }
+  ]
+}
